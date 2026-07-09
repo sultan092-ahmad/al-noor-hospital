@@ -16,12 +16,12 @@ function Login({
     try {
 
       const res = await axios.post(
-        "http://localhost:5000/api/user/login",
-        {
-          email,
-          password
-        }
-      );
+        `${import.meta.env.VITE_API_URL}/api/user/login`,
+          {
+              email,
+              password
+  }
+);
 
       if (res.data.success) {
   localStorage.setItem("token", res.data.token);
