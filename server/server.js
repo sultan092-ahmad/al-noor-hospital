@@ -21,8 +21,7 @@ mongoose.connect(process.env.MONGO_URL)
     console.log("✅ MongoDB Connected");
 })
 .catch((err) => {
-    console.error("❌ MongoDB Error:");
-    console.error(err.message);
+    console.error("❌ MongoDB Error:", err);
 });
 app.get("/", (req, res) => {
   res.send("Hospital Backend Running 🚀");
