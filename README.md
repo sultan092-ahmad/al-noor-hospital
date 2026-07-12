@@ -1,16 +1,112 @@
-# React + Vite
+# 🏥 AL-NOOR Hospital Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A modern **Full Stack MERN Hospital Management System** developed during my internship to simplify hospital operations. The application allows patients to register, log in securely, and book doctor appointments online through a responsive and user-friendly interface.
+---
 
-Currently, two official plugins are available:
+## 🚀 Live Demo
+https://al-noor-hospital.vercel.app
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 📌 Features
 
-## React Compiler
+- 👤 User Registration
+- 🔐 Secure Login (JWT Authentication)
+- 🔒 Password Encryption using bcryptjs
+- 📅 Online Appointment Booking
+- 👨‍⚕️ Doctor Information
+- 📱 Responsive Design
+- ☁️ MongoDB Atlas Integration
+-    About Section
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Tech Stack
+### Frontend
+- React.js
+- JavaScript
+- CSS3
 
-## Expanding the Oxlint configuration
+### Backend
+- Node.js
+- Express.js
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+### Database
+- MongoDB Atlas
+- Mongoose
+
+### Authentication
+- JWT (JSON Web Token)
+- bcryptjs
+
+### Deployment
+- Vercel
+- Render
+
+### Version Control
+- Git
+- GitHub
+
+---
+
+## 📂 Folder Structure
+
+```
+hospital-react/
+│
+├── client/
+│   ├── src/
+│   ├── public/
+│   └── package.json
+│
+└── server/
+    ├── models/
+    ├── routes/
+    ├── server.js
+    ├── package.json
+    └── .env
+```
+
+## ⚙️ Installation
+
+### Clone Repository
+
+```bash
+git clone https://github.com/sultan092-ahmad/al-noor-hospital.git
+```
+### Install Frontend
+```bash
+cd client
+npm install
+npm run dev
+```
+
+### Install Backend
+```bash
+cd server
+npm install
+npm start
+```
+
+## 🔑 Environment Variables
+
+Create a `.env` file inside the **server** folder.
+
+```env
+MONGO_URL=mongodb+srv://ahmadgitam02_db_user:Sultan12345@cluster0.cydthin.mongodb.net/hospitalDB?retryWrites=true&w=majority&appName=Cluster0
+JWT_SECRET=hospital_secret_key
+
+## 🎯 Future Improvements
+
+- 👨‍💼 Admin Dashboard
+- 👨‍⚕️ Doctor Dashboard
+- 👤 Patient Dashboard
+- 💳 Online Payment Gateway
+- 📧 Email Notifications
+- ☁️ Cloudinary Image Upload
+- 📄 PDF Prescription
+- 📊 Analytics Dashboard
+---
+
+## 👨‍💻 Developed By
+**Sultan Ahmad**
+B.Tech (Computer Science & Engineering)
+
+## ⭐ If you like this project
+Please ⭐ this repository and share your feedback.
